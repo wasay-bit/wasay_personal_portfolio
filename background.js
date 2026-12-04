@@ -38,7 +38,7 @@ export function startBackground(canvas) {
     const BLUE = light ? "29,95,191" : "90,169,255";
     const GREEN = light ? "11,122,87" : "78,240,184";
     const ORANGE = light ? "196,86,11" : "255,180,84";
-    const LINE_ALPHA = light ? 0.42 : 0.18;
+    const LINE_ALPHA = light ? 0.42 : 0.3;
     const POINTER_ALPHA = light ? 0.55 : 0.35;
 
     for (const n of nodes) {
@@ -75,7 +75,7 @@ export function startBackground(canvas) {
         ctx.lineTo(mouse.x, mouse.y);
         ctx.stroke();
       }
-      ctx.fillStyle = a.blue ? `rgba(${BLUE},${light ? 0.75 : 0.6})` : `rgba(${GREEN},${light ? 0.7 : 0.55})`;
+      ctx.fillStyle = a.blue ? `rgba(${BLUE},${light ? 0.75 : 0.85})` : `rgba(${GREEN},${light ? 0.7 : 0.8})`;
       ctx.beginPath();
       ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
       ctx.fill();
