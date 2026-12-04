@@ -135,8 +135,10 @@ button:disabled{opacity:.45; cursor:not-allowed}
 /* involvement */
 .inv{display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding-inline:0; padding:4px 2px 16px; scrollbar-width:thin; scrollbar-color:var(--accent) transparent; -webkit-overflow-scrolling:touch; overscroll-behavior-x:contain}
 .inv:focus-visible{outline:2px solid var(--accent); outline-offset:4px; border-radius:12px}
-.inv > .inv-card{flex:0 0 min(340px, 82%); scroll-snap-align:start; display:grid; gap:14px; align-content:start}
-.inv-card{display:grid; gap:14px; align-content:start}
+.inv > .inv-card{flex:0 0 min(340px, 82%); scroll-snap-align:start; display:flex; flex-direction:column; gap:14px}
+.inv-card{display:flex; flex-direction:column; gap:14px}
+.inv-card > div:last-child{flex:1; display:flex; flex-direction:column}
+.inv-card .mini{margin-top:auto; align-self:flex-start}
 @media print{.inv{display:grid; grid-template-columns:1fr; overflow:visible}}
 .inv-card h3{margin:4px 0 6px}
 .inv-card p{margin:0; font-size:14.5px}
