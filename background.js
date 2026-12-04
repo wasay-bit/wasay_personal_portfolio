@@ -23,8 +23,8 @@ export function startBackground(canvas) {
     nodes = Array.from({ length: count }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.28,
-      vy: (Math.random() - 0.5) * 0.28,
+      vx: (Math.random() - 0.5) * 0.08,
+      vy: (Math.random() - 0.5) * 0.08,
       r: Math.random() * 1.3 + 0.7,
       blue: Math.random() < 0.5,
     }));
